@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Edit(./.env)",
+      "Edit(./.claude/settings.json)",
+      "Edit(./scripts/txcheck.ts)",
+      "Edit(./scripts/simcheck.ts)",
+      "Edit(./scripts/sender.ts)",
+      "Edit(./scripts/keyvault.ts)",
+      "Edit(./scripts/make-wallet.ts)",
+      "Edit(./scripts/owner.ts)",
+      "Edit(./scripts/buttons.ts)",
+      "Edit(./scripts/close-flow.ts)",
+      "Edit(./scripts/close-build.ts)"
+    ]
+  }
+}

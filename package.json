@@ -1,0 +1,24 @@
+{
+  "name": "lp-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analyse Meteora DLMM trades with Claude Code",
+  "scripts": {
+    "check": "tsx scripts/check-setup.ts",
+    "alerts": "tsx scripts/lp-alerts.ts",
+    "alerts:test": "tsx scripts/lp-alerts.ts --test",
+    "test": "tsx --test tests/*.test.ts",
+    "make-wallet": "tsx scripts/make-wallet.ts",
+    "try-close": "tsx scripts/try-close.ts",
+    "keys": "tsx scripts/keys.ts",
+    "window": "tsx scripts/window.ts"
+  },
+  "dependencies": {
+    "@meteora-ag/dlmm": "^1.9.14",
+    "@resvg/resvg-js": "^2.6.2",
+    "@solana/web3.js": "^1.99.0",
+    "bn.js": "^5.2.5",
+    "dotenv": "^18.0.6",
+    "tsx": "^4.23.15"
+  }
+}
